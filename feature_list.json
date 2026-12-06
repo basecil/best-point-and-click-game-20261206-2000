@@ -1,0 +1,60 @@
+{
+ "features": [
+  {
+   "desc": "5 painted canvas rooms (cliff, cottage, cave, lamp room, dawn harbor) with animated sea/sky/fireflies",
+   "id": "painted-scenes",
+   "passes": true
+  },
+  {
+   "desc": "Mira the keeper walks to clicks with walk cycle, faces direction, scales per room",
+   "id": "character-walk",
+   "passes": true
+  },
+  {
+   "desc": "18 labeled hotspots with hover glow + nameplate, look/take/use/talk smart actions",
+   "id": "hotspots",
+   "passes": true
+  },
+  {
+   "desc": "Inventory strip, 8 items, select item then click hotspot to use it",
+   "id": "inventory",
+   "passes": true
+  },
+  {
+   "desc": "Dialogue line box with speaker name, typewriter text, choice buttons at finale",
+   "id": "dialogue",
+   "passes": true
+  },
+  {
+   "desc": "7-step chain: key under stone, unlock cottage, oil+matches+cloth, crank from cave, clean lens, install crank, light lamp",
+   "id": "puzzle-chain",
+   "passes": true
+  },
+  {
+   "desc": "2 endings via final signal choice, ending screen with stats and restart",
+   "id": "endings",
+   "passes": true
+  },
+  {
+   "desc": "Objective line + H hint that always points at the next step",
+   "id": "hint-objective",
+   "passes": true
+  },
+  {
+   "desc": "WebAudio waves ambience + chimes, M mute, no audio files",
+   "id": "audio",
+   "passes": true
+  },
+  {
+   "desc": "?shot= modes render cliff/cottage/lamp/cave with character, 3+ labeled hotspots, dialogue, 2+ inventory items",
+   "id": "shots",
+   "passes": true
+  },
+  {
+   "desc": "Canvas scales to window, keyboard arrows/H/R/M work, no console errors, no network",
+   "id": "responsive",
+   "passes": true
+  }
+ ],
+ "title": "The Lantern Keeper's Last Night \u2014 5 rooms, 18 hotspots, 8 items, 7 puzzles, 2 endings"
+}

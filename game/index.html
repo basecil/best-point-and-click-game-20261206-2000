@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Crect width=%2716%27 height=%2716%27 fill=%27%230b1533%27/%3E%3Ccircle cx=%278%27 cy=%278%27 r=%274%27 fill=%27%23ffd98a%27/%3E%3C/svg%3E">
+<title>The Lantern Keeper's Last Night — 5 rooms, 18 hotspots, 8 items, 7 puzzles, 2 endings</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0a0e1a; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: pointer; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="The Lantern Keeper's Last Night: a point and click adventure. Click hotspots to look, take, use and talk; select an inventory item, then click where to use it."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
